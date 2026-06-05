@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "rewrites": [
+    {
+      "source": "/api/:path*",
+      "destination": "/api/index.ts"
+    },
+    {
+      "source": "/extension-beta.zip",
+      "destination": "/api/index.ts"
+    },
+    {
+      "source": "/((?!api|extension-beta.zip).*)",
+      "destination": "/index.html"
+    }
+  ]
+}
